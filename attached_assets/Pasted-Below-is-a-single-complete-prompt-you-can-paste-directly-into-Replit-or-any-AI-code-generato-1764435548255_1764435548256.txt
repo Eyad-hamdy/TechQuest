@@ -1,0 +1,210 @@
+Below is a **single, complete prompt** you can paste directly into **Replit (or any AI code generator)** to generate the full SDG-3 health project with:
+✔ many symptoms
+✔ many diseases
+✔ user health data
+✔ AI risk prediction
+✔ symptom analyzer
+✔ dashboards
+✔ backend + frontend
+✔ database
+✔ APIs
+✔ everything in one unified prompt
+
+---
+
+# ✅ **Your Full Replit Prompt (Copy & Paste):**
+
+```
+I want you to generate a full software project called **HealthGuard AI Plus**, fully aligned with **UN SDG 3 – Good Health and Well-being**.
+
+This project is 100% software (no hardware).  
+Build it as a **full-stack system** with:
+- Backend: Python (FastAPI), Machine Learning models (scikit-learn / TensorFlow)
+- Frontend: React or Flutter
+- Database: PostgreSQL
+- Architecture: clean, modular, scalable
+- API endpoints documented
+
+The system must include all of the following features:
+
+======================================================
+## 1) User Personal Health Data Module
+======================================================
+Collect detailed user data:
+- Age, gender, weight, height, location
+- Lifestyle (sleep hours, water intake, activity level)
+- Work type (office, active, mixed)
+- Smoking status
+- Family medical history (diabetes, hypertension, heart disease)
+- User's medical history (diabetes, thyroid, asthma, cardiac issues)
+- Current medications
+
+Build endpoints:
+- POST /register
+- GET /user/{id}
+- PUT /user/{id}
+
+Database tables must include fields for all of these.
+
+======================================================
+## 2) Comprehensive Symptom Tracking System (70+ symptoms)
+======================================================
+Include major symptom groups:
+
+### General:
+fever, chills, fatigue, weight loss, weight gain, excessive thirst, dry mouth, sweating, dizziness, fainting, insomnia
+
+### Respiratory:
+dry cough, wet cough, shortness of breath, wheezing, sore throat, nasal blockage, runny nose
+
+### Cardiac:
+chest pain, chest pressure, palpitations, slow heartbeat, fast heartbeat, cold limbs, leg swelling
+
+### Digestive:
+nausea, vomiting, stomach pain, diarrhea, constipation, acid reflux, bloating, loss of appetite
+
+### Neurological:
+migraine, headache (tension, back of head), numbness, tingling, tremor, seizures, memory issues, concentration issues
+
+### Eye:
+dry eyes, redness, blurred vision, sensitivity to light, tearing
+
+### Ear:
+ear pain, ear ringing, hearing loss, vertigo
+
+### Skin:
+rash, itching, redness, dryness, cracking, acne, hair loss
+
+### Endocrine/Hormonal:
+cold intolerance, heat intolerance, irregular periods, excessive thirst, frequent urination
+
+Endpoints:
+- POST /symptoms/add
+- GET /symptoms/user/{id}
+- GET /symptoms/trends/{id}
+
+======================================================
+## 3) Disease Catalog (30+ diseases)
+======================================================
+The system should include risk analysis for these diseases:
+
+### Chronic:
+type 1 diabetes, type 2 diabetes, hypertension, hypotension, obesity, heart disease, kidney failure, hypothyroidism, hyperthyroidism
+
+### Respiratory:
+asthma, bronchitis, pneumonia, COPD
+
+### Digestive:
+GERD, IBS, ulcers, gastritis, lactose intolerance
+
+### Neurological:
+migraine, neuropathy, depression, anxiety, insomnia
+
+### Skin:
+eczema, psoriasis, dermatitis
+
+### Hormonal:
+PCOS, thyroid disorders
+
+Create a table:
+- disease_id
+- disease_name
+- disease_category
+- associated_symptoms (list)
+- risk_factors
+
+======================================================
+## 4) AI Models
+======================================================
+
+### A) Symptom Pattern Recognizer
+- Detect symptom clusters (e.g., thirst + urination + fatigue → diabetes risk)
+- Model type: rule-based + ML classifier
+
+### B) Disease Risk Prediction Model
+Inputs:
+- personal data
+- lifestyle
+- symptoms (last 7 days)
+- vitals (optional)
+
+Output:
+- Risk score for each disease (0–100)
+- Explanation of which symptoms contributed
+
+Build a FastAPI endpoint:
+- POST /ai/predict_risk
+
+### C) Trend Analyzer (Time-series)
+- Tracks changes in symptoms over weeks
+- Detects worsening/improving conditions
+
+Endpoint:
+- GET /ai/trends/{user_id}
+
+======================================================
+## 5) Health Dashboard
+======================================================
+
+For the frontend, build pages:
+
+### User Dashboard
+- Today's symptoms
+- Weekly symptom trends
+- Disease risk chart (radar or bar chart)
+- Health score (0–100)
+
+### Doctor Dashboard (simplified)
+- List of patients
+- Risk levels
+- Graphs of symptoms over time
+- Alerts for high-risk users
+
+======================================================
+## 6) Alerts & Recommendations
+======================================================
+The system must automatically generate:
+
+### Alerts:
+- dangerous symptom patterns  
+- rising risk scores  
+- abnormal vital trends  
+
+### Recommendations:
+- drink more water  
+- get more sleep  
+- reduce caffeine  
+- seek medical attention if patterns persist  
+
+======================================================
+## 7) Required Output
+======================================================
+
+Generate:
+1. System Architecture (diagram in text form)
+2. ERD including all symptoms & diseases
+3. Backend code (FastAPI project structure + sample AI model code)
+4. Database schema (PostgreSQL)
+5. API routes + documentation
+6. Frontend UI components (React or Flutter code structure)
+7. Example JSON for prediction input
+8. A README explaining the project and how it meets SDG 3
+
+======================================================
+
+Now please generate the full project in Replit-friendly format with folders, code blocks, and clear instructions.
+```
+
+---
+
+# ✅ Ready.
+
+If you want, I can ALSO generate:
+
+✔ the AI model code
+✔ the entire folder structure already written
+✔ a full ERD diagram
+✔ React UI already coded
+✔ a README.md you can paste directly
+
+Just tell me **“give me the full code version”** and I’ll produce everything.
